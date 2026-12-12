@@ -1,0 +1,8 @@
+bin/
+obj/
+dist/*
+!dist/Deadfall.cs
+.vs/
+*.user
+.env
+releases/
